@@ -1,6 +1,8 @@
 package il.ac.tau.cs.software1.bigram;
 
 import java.io.*;
+import java.lang.reflect.Array;
+import java.util.Arrays;
 import java.util.Locale;
 
 public class BigramModel {
